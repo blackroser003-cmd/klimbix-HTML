@@ -1,0 +1,259 @@
+
+/* 1. Overall website styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f3eaff;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+
+/* 2. Header */
+
+header {
+    background: linear-gradient(135deg, #e9d5ff, #d8b4fe);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.logo {
+    font-size: 60px;
+}
+
+header h1 {
+    color: #581c87;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+header p {
+    color: #5b4775;
+    font-size: 17px;
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+
+/* 3. Navigation bar */
+
+nav {
+    background-color: #6b21a8;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 18px;
+    display: inline-block;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #f0abfc;
+}
+
+
+/* 4. Main content */
+
+main {
+    max-width: 1100px;
+    width: 90%;
+    margin: 35px auto;
+}
+
+
+/* 5. All sections */
+
+main section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(91, 33, 182, 0.10);
+}
+
+
+/* 6. Section headings */
+
+main h2 {
+    color: #6b21a8;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+
+/* 7. Home section */
+
+#home {
+    text-align: center;
+    padding: 50px 30px;
+}
+
+#home h2 {
+    font-size: 34px;
+    color: #7e22ce;
+}
+
+
+/* 8. About Me section */
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.about-content img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    background-color: #231f20;
+    padding: 10px;
+    border: 3px solid #d8b4fe;
+    border-radius: 18px;
+    flex-shrink: 0;
+}
+
+.about-content p {
+    flex: 1;
+}
+
+
+/* 9. Paragraphs and lists */
+
+main p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+main ol {
+    padding-left: 25px;
+    line-height: 2.2;
+}
+
+main li {
+    padding-left: 5px;
+}
+
+
+/* 10. Contact section */
+
+#contact form {
+    margin-top: 25px;
+}
+
+#contact label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #4c1d95;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #c4a5df;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: 2px solid #a855f7;
+    border-color: #a855f7;
+}
+
+#contact textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+
+/* 11. Submit and Reset buttons */
+
+#contact input[type="submit"],
+#contact input[type="reset"] {
+    width: auto;
+    margin-top: 18px;
+    margin-right: 10px;
+    padding: 12px 22px;
+    background-color: #6b21a8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contact input[type="submit"]:hover,
+#contact input[type="reset"]:hover {
+    background-color: #4c1d95;
+}
+
+
+/* 12. Footer */
+
+footer {
+    background-color: #581c87;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* 13. Responsive design */
+
+@media (max-width: 650px) {
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    main section {
+        padding: 22px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-content img {
+        width: 170px;
+        height: 170px;
+    }
+
+    #home h2 {
+        font-size: 27px;
+    }
+}

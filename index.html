@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <span class="logo">🪷</span>
+        <h1>Personal Profile</h1>
+        <p>Exploring, learning, and discovering something new every day.</p>
+    </header>
+    <nav>
+        <!--# symbol tells HTML that we are linking to an ID within the same webpage, rather than 
+        opening another website.-->
+        <a href="#home">Home</a>
+        <a href="#about">About me</a>
+        <a href="#interests">Interests</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <main>
+        <section id="home">
+            <h2>Welcome!</h2>
+            <p>Get a glimpse of my world — what I enjoy, what I create, and what I'm learning.</p>
+        </section>
+        <section id="about">
+            <h2>About Me</h2>
+
+                <div class="about-content">
+                    <img src="AP-logo.webp" alt="AP logo">
+
+                    <p>
+                        Hey! I'm Anwesha, a Computer Science student at KIIT,
+                        currently exploring the world of technology and cybersecurity.
+                        When I'm not studying, you'll probably find me drawing or
+                        reading a book. I'm still discovering my interests, trying
+                        new things, and learning something new along the way.
+                    </p>
+                </div>   
+        </section>
+        <section id="interests">
+            <h2>My Interests:- </h2>
+            <ol>
+                <li>Cyber Security</li>
+                <li>Web Development</li>
+                <li>Cloud Computing</li>
+                <li>Drawing</li>
+                <li>Reading books</li>
+            </ol>
+        </section>
+        <section id="skills">
+            <h2>My Skills:- </h2>
+            <ol>
+                <li>C++</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Drawing</li>
+            </ol>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out if you'd like to connect!</p>
+            
+            <p>Email: 26157043@kiit.ac.in</p>
+            <p>GitHub: <a href="https://github.com/blackroser003-cmd" target="_blank">Visit my GitHub</a></p>
+            <p>LinkedIn:
+                <a href="https://www.linkedin.com/in/anwesha-priyadarshini-06b839424?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+                Visit my LinkedIn
+                </a>
+            </p>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Your email" required>
+                <label for="website">Website (Optional):</label>
+                <input type="url" id="website" name="website" placeholder="https://example.com">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" placeholder="Your message" required minlength="10" maxlength="500"></textarea>
+                <input type="submit" value="Send Message or any feedback" >
+                <br><br>
+                <input type="reset" value="Reset">
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>2026 Anwesha Priyadarshini. All rights reserved.</p>
+    </footer>
+</body>
+</html>
